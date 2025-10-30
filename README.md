@@ -138,3 +138,20 @@ The former is a simple example using only Asp.NET components, and the latter is 
 ```
 
 4. Run `dotnet-lambda deploy-serverless` to deploy the Lambda function
+
+#### Deploying to Lambda using OpenTofu
+
+1. Create a `infra/terraform.tfvars` file with your variables, for ex:
+
+```
+git_lfs_username = "user"
+git_lfs_password = "pass"
+lambda_name     = "mycoollambda"
+aws_region      = "us-west-2"
+```
+
+2. Run the deployment script:
+
+```
+./publish_lambda.sh
+```
